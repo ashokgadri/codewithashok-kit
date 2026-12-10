@@ -11,6 +11,7 @@ I make short videos on backend, AI and security: YouTube and Instagram **@ashokg
 | [unpurple](skills/unpurple) | AI skill | Stops your AI from building the same purple website as everyone else. Asks for your brand first, bans the default AI look. | Why does every AI website look the same? |
 | [laravel-port](skills/laravel-port) | AI skill | Moves one feature of your Laravel PHP app to Laravel Rust or Laravel Go, and checks it still behaves the same. | Laravel is now Rust and Go |
 | [animate-with-code](skills/animate-with-code) | AI skill + code | Describe a scene, get a 1080x1920 MP4. HTML + Playwright + ffmpeg, the setup behind my own animations. | This animation was made with code |
+| [astar-on-your-city](code/astar-on-your-city) | Code | Dijkstra vs A* on the real roads of any city. Prints how many junctions each one checks. | Same route home, six times fewer junctions |
 
 Each folder has its own README with what you need and how to use it.
 
