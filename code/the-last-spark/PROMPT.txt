@@ -1,0 +1,11 @@
+Create an original 12.6-second silent-story animation called The Last Spark using Blender 5.3 Python and Cycles. Deliver runnable source scripts that build the scene from an empty file. Use 1080 × 1920 portrait, 30 fps, 378 frames and an editorial loop. No speech or music.
+
+Frame a tabletop at matchstick height with a 64 mm lens. A narrow luminous seam divides charcoal grey on the left from warm ivory on the right. Label the halves 2026 and 2027 near the top, clear of the fire. Use shallow depth of field, a soft rim light, warm moving reflections from the fire, and sparse ash motes. Keep the floor on the right clean.
+
+Build two articulated matchstick figures with slender wooden limbs, little hands, irregular match heads and tiny inset eyes. The old one is nearly spent, bent, porous and cracked, with glowing seams. The other has pale longitudinal wood grain and a granular red head. Plant each foot during weight transfer. Let the old match stumble while the fresh one walks lightly.
+
+Use these times in the finished video. Start with both matches visible. Have them approach and raise a hand to the seam. Ease the camera closer, recess the seam behind their faces and bring their heads into contact. At 2.85 seconds a short tongue of flame crosses and lights 2027. The new match flinches and pulls away. Use translucent emissive flame surfaces, a bright core, warm tapered edges, changing curvature and flickering point lights.
+
+Let 2026 weaken as 2027 raises a hand to its chest. At 5.45 seconds the old flame goes out. Emit smoke from the moving tip, letting earlier wisps rise independently. Tremble, drop one knee at 6.02 seconds and pitch forward under gravity. At 6.46 seconds the body hits the floor. Keep the head and torso recognizable. Scatter small bouncing charcoal chips, a soft cloud of dust and fading embers. Let 2027 watch in silence, pivot at 8.52 seconds and walk away at 9.05. Reset the scene discreetly while the characters are offscreen and match the closing stride to the opening.
+
+Render a numbered PNG sequence, export an event cue sheet, and assemble with FFmpeg. Sync real footfalls, light crackling, a match strike, knee contact and dry wood debris. Leave a quiet beat after the collapse. Preserve the loop across both sound and picture. Include commands to render a test still and the whole film.

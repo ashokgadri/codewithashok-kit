@@ -1,0 +1,9 @@
+frames/
+test/
+recordings/
+__pycache__/
+*.wav
+*.ttf
+*.mp4
+*.png
+*.filter

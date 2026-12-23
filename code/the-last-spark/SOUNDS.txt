@@ -1,0 +1,15 @@
+https://mixkit.co/license/
+https://mixkit.co/free-sound-effects/fire/
+1330 Campfire crackles
+1329 Campfire burning crackles
+2590 Fire match lighting
+https://mixkit.co/free-sound-effects/footsteps/
+1269 Walking on stones loop
+534 Footsteps on mattress loop
+https://mixkit.co/free-sound-effects/wood/
+2945 Twig breaking
+3141 Small wood plank pile drop
+https://mixkit.co/free-sound-effects/debris/
+404 Dusty debris short fall
+
+The MP3 samples are from the Mixkit preview player. The library does not document recording methods for individual sounds.
