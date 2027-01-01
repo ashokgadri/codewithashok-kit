@@ -1,0 +1,1 @@
+Plan one small feature: an orders API with POST /orders and GET /orders/{id}, stored in the PostgreSQL orders table. An order has a customer id and a list of items, each with a SKU, quantity and unit price. Follow the project skills. Show me the plan. Do not write code yet.

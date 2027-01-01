@@ -14,6 +14,7 @@ I make short videos on backend, AI and security: YouTube and Instagram **@ashokg
 | [astar-on-your-city](code/astar-on-your-city) | Code | Dijkstra vs A* on the real roads of any city. Prints how many junctions each one checks. | Same route home, six times fewer junctions |
 | [the-last-spark](code/the-last-spark) | Blender + Python | [Get the prompt](code/the-last-spark/PROMPT.txt) and animate two matchsticks passing a flame in a 12.6-second loop. | 2026 Gives Its Last Spark to 2027 |
 | [hashmap-one-step](code/hashmap-one-step) | Code | A tiny hash map you can read (boxes, collisions, growing) and a list vs set race over 1,000,000 numbers. | What happens inside users["riya"] |
+| [ai-backend-starter](code/ai-backend-starter) | AI skills + code | A working FastAPI and PostgreSQL orders API with tests, plus the four skills, two agents and prompts to build it yourself with Claude Code. | AI Backend Roadmap 2027: Build a Backend With AI in 5 Steps |
 
 Each folder has its own README with what you need and how to use it.
 

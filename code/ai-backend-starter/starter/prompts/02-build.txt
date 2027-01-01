@@ -1,0 +1,5 @@
+The plan is approved. Build it, following the project skills. Then:
+1. Have the tester agent write and run the tests.
+2. Save the full change, including new files, to .review/changes.diff.
+3. Have the code-reviewer agent check that diff.
+Do not fix anything the tester or reviewer reports. Finish with the exact pytest summary line and the reviewer's findings, most serious first.
